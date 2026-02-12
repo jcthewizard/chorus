@@ -1,0 +1,23 @@
+# Environment and secrets (never commit real keys)
+.env
+.env.local
+.env.*.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+
+# Data and DB (regenerate or keep local)
+data/
+*.db
+
+# IDE / OS
+.idea/
+.vscode/
+.DS_Store
